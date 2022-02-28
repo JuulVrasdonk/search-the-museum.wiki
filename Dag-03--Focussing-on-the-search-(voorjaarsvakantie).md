@@ -73,7 +73,7 @@ figCaption.textContent = piece.title.length > 40 ? piece.title.substring(0, 40 -
 
 ***
 
-##Reflectie
+## Reflectie
 Deze wiki is eigenlijk een samenvoeging van twee halve (vakantie) dagen achter elkaar. 
 Wel lekker gewerkt. Ik wil me verder gaan focussen op routing. Dat heb ik nog nooit echt gebruikt
 maar klink wel heel interessant. 
