@@ -17,13 +17,13 @@ De User Story sprak me aan omdat er nog veel ruimte was voor eigen interpretatie
 Toen ik mijn User Story koos had ik meteen al een beeld van hoe de app zou moeten gaan werken. 
 Toch besloot ik nog wel een aantal schetsen te maken van de main-flow van de app. 
 
-![](https://github.com/JuulVrasdonk/search-the-museum/blob/main/assets/wiki/Wireframes%20-%20iPhone%2012%20-%201.png | width=100)
+![](https://github.com/JuulVrasdonk/search-the-museum/blob/main/assets/wiki/Wireframes%20-%20iPhone%2012%20-%201.png)
 01 - Landing page
 
-![](https://github.com/JuulVrasdonk/search-the-museum/blob/main/assets/wiki/Wireframes%20-%20iPhone%2012%20-%202.png | width=100)
+![](https://github.com/JuulVrasdonk/search-the-museum/blob/main/assets/wiki/Wireframes%20-%20iPhone%2012%20-%202.png)
 02 - Zoeken...
 
-![](https://github.com/JuulVrasdonk/search-the-museum/blob/main/assets/wiki/Wireframes%20-%20iPhone%2012%20-%203.png | width=100)
+![](https://github.com/JuulVrasdonk/search-the-museum/blob/main/assets/wiki/Wireframes%20-%20iPhone%2012%20-%203.png)
 03 - Detail page
 
 In deze schetsen ben ik niet echt ingegaan op de details. Het was puur om mijn ideeën even op papier te zetten. 
