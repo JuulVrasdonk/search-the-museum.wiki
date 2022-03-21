@@ -77,7 +77,7 @@ const detail = () => {
 ***
 ## Reflectie
 Ik heb vandaag echt heel lekker door gewerkt. Al mijn code staat in overzichtelijke 
-code en ik mijn eerste stappen gezet in de wereld van routing. 
+code en ik heb mijn eerste stappen gezet in de wereld van routing. 
 Morgen wil ik een detail-pagina-template maken waarin ieder kunstwerk past. 
 Ook wil ik nog kijken naar de states van mijn app.
 
